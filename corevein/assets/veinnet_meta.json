@@ -1,0 +1,21 @@
+{
+  "model_code": "corevein-veinfcn-v1",
+  "architecture": {
+    "in_channels": 1,
+    "channels": 24,
+    "blocks": 4,
+    "num_classes": 1
+  },
+  "normalizer": {
+    "center": 0.35376462031671774,
+    "scale": 1.829623922676888,
+    "log_transform": true,
+    "eps": 1e-06
+  },
+  "weights": "veinnet_state.pt",
+  "trained": true,
+  "train_steps": 500,
+  "train_sections": 12,
+  "train_size": 320,
+  "train_seconds": 204.3
+}

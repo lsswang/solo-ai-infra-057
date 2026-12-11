@@ -1,0 +1,83 @@
+{
+  "scenario": "tile/overlap/micro-batch tradeoff sweep @512x1024 fp64",
+  "gt_vein_ratio": 0.4199848175048828,
+  "rows": [
+    {
+      "tile": 64,
+      "overlap": 24,
+      "micro_batch": 1,
+      "n_tiles": 325,
+      "wall_ms": 1121.8,
+      "forward_ms": 1108.5,
+      "fusion_ms": 10.28,
+      "sampler_peak_rss_mb": 281.0,
+      "vein_ratio": 0.41902
+    },
+    {
+      "tile": 96,
+      "overlap": 32,
+      "micro_batch": 1,
+      "n_tiles": 128,
+      "wall_ms": 981.7,
+      "forward_ms": 972.6,
+      "fusion_ms": 6.4,
+      "sampler_peak_rss_mb": 297.5,
+      "vein_ratio": 0.41902
+    },
+    {
+      "tile": 128,
+      "overlap": 48,
+      "micro_batch": 1,
+      "n_tiles": 78,
+      "wall_ms": 1121.3,
+      "forward_ms": 1112.5,
+      "fusion_ms": 6.02,
+      "sampler_peak_rss_mb": 322.3,
+      "vein_ratio": 0.41902
+    },
+    {
+      "tile": 128,
+      "overlap": 48,
+      "micro_batch": 4,
+      "n_tiles": 78,
+      "wall_ms": 1974.8,
+      "forward_ms": 1969.0,
+      "fusion_ms": 3.19,
+      "sampler_peak_rss_mb": 438.3,
+      "vein_ratio": 0.41902
+    },
+    {
+      "tile": 192,
+      "overlap": 64,
+      "micro_batch": 1,
+      "n_tiles": 32,
+      "wall_ms": 1807.8,
+      "forward_ms": 1801.2,
+      "fusion_ms": 3.94,
+      "sampler_peak_rss_mb": 391.0,
+      "vein_ratio": 0.41902
+    },
+    {
+      "tile": 256,
+      "overlap": 64,
+      "micro_batch": 1,
+      "n_tiles": 15,
+      "wall_ms": 1548.9,
+      "forward_ms": 1544.0,
+      "fusion_ms": 2.25,
+      "sampler_peak_rss_mb": 439.0,
+      "vein_ratio": 0.41902
+    },
+    {
+      "tile": 256,
+      "overlap": 96,
+      "micro_batch": 4,
+      "n_tiles": 18,
+      "wall_ms": 2059.7,
+      "forward_ms": 2054.3,
+      "fusion_ms": 1.73,
+      "sampler_peak_rss_mb": 838.3,
+      "vein_ratio": 0.41902
+    }
+  ]
+}

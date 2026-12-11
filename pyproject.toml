@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "corevein-seamless"
+version = "1.0.0"
+description = "岩心薄片滑窗无拼缝推算器与取样封存台 (seamless sliding-window vein inference + sampling station)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+include = ["corevein*"]
+
+[tool.setuptools.package-data]
+corevein = ["assets/*.json", "assets/*.pt"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "fullstress: 运行 512x1024 双精度整片 520MB/4.5s 压测（需 COREVEIN_RUN_STRESS=1）",
+]

@@ -1,0 +1,16 @@
+{
+  "scenario": "naive whole-image im2col expansion (the >1.7 GiB blunt approach)",
+  "image": {
+    "height": 512,
+    "width": 1024
+  },
+  "channels": 56,
+  "unfold_columns_gib": 1.969,
+  "unfold_columns_bytes": 2113929216,
+  "rss_peak_vmhwm_mb": 4530.6,
+  "rss_peak_ru_maxrss_mb": 4530.6,
+  "rss_peak_sampler_mb": 4530.9,
+  "exceeds_1_7gib": true,
+  "elapsed_s": 1.223,
+  "note": "整图尺度显式展开 + 全幅卷积；流式方案把展开限制在单块 T x T 上。"
+}

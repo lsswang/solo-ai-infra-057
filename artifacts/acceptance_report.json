@@ -1,0 +1,1179 @@
+{
+  "generated_at": "2026-12-10T20:14:14.649858+00:00",
+  "version": "1.0.0",
+  "environment": {
+    "python": "3.11.2",
+    "torch": "2.7.1+cpu",
+    "numpy": "2.2.6",
+    "torch_threads": 1
+  },
+  "image": {
+    "height": 512,
+    "width": 1024,
+    "dtype": "float64",
+    "seed": 20261210,
+    "gt_vein_ratio": 0.4199848175048828,
+    "hdr_min": 0.10849325208867339,
+    "hdr_max": 18.05623061453387
+  },
+  "model": {
+    "code": "corevein-veinfcn-v1",
+    "meta": {
+      "model_code": "corevein-veinfcn-v1",
+      "architecture": {
+        "in_channels": 1,
+        "channels": 24,
+        "blocks": 4,
+        "num_classes": 1
+      },
+      "weights": "veinnet_state.pt",
+      "trained": true,
+      "train_steps": 500,
+      "train_sections": 12,
+      "train_size": 320,
+      "train_seconds": 204.3
+    },
+    "normalizer": {
+      "center": 0.35376462031671774,
+      "scale": 1.829623922676888,
+      "log_transform": true,
+      "eps": 1e-06
+    }
+  },
+  "legacy_demonstration": {
+    "legacy_b1_vs_b4_map_maxdiff": 0.9922160347970905,
+    "new_b1_vs_b4_map_maxdiff": 0.0,
+    "legacy_b1_jump_residual_max": 0.9922919981961548,
+    "legacy_b4_jump_residual_max": 0.938266028534266,
+    "new_b4_jump_residual_max": 3.3306690738754696e-16
+  },
+  "sliding_window_matrix": [
+    {
+      "name": "new_t128_o48_b1",
+      "tile": 128,
+      "overlap": 48,
+      "micro_batch": 1,
+      "n_tiles": 78,
+      "max_abs_diff_vs_whole": 5.551115123125783e-16,
+      "mean_abs_diff_vs_whole": 1.6687900674030628e-17,
+      "ratio_tiled": 0.4190196990966797,
+      "ratio_whole": 0.4190196990966797,
+      "ratio_gt": 0.4199848175048828,
+      "ratio_diff_vs_whole": 0.0,
+      "ratio_diff_vs_gt": 0.000965118408203125,
+      "forward_s": 1.0850704010154004,
+      "fusion_s": 0.005571355988649884,
+      "wall_s": 1.100588979999884,
+      "seam": {
+        "seam_median_grad": 0.00011468513293631365,
+        "seam_p99_grad": 0.4238424285326262,
+        "seam_max_grad": 0.7875984345067046,
+        "interior_median_grad": 0.00011301516286086125,
+        "interior_p99_grad": 0.428196538846115,
+        "seam_ratio_median": 1.0147765133315065,
+        "seam_ratio_p99": 0.9898315144601311,
+        "seam_second_diff_max": 0.8888188356020261,
+        "n_seam_lines": 34
+      },
+      "jump_residual": {
+        "jump_residual_max": 3.3306690738754696e-16,
+        "jump_residual_p99": 1.1102230246251565e-16,
+        "jump_residual_mean_abs": 1.0831395311516764e-17
+      }
+    },
+    {
+      "name": "new_t128_o48_b4",
+      "tile": 128,
+      "overlap": 48,
+      "micro_batch": 4,
+      "n_tiles": 78,
+      "max_abs_diff_vs_whole": 5.551115123125783e-16,
+      "mean_abs_diff_vs_whole": 1.6687900674030628e-17,
+      "ratio_tiled": 0.4190196990966797,
+      "ratio_whole": 0.4190196990966797,
+      "ratio_gt": 0.4199848175048828,
+      "ratio_diff_vs_whole": 0.0,
+      "ratio_diff_vs_gt": 0.000965118408203125,
+      "forward_s": 1.882257496989041,
+      "fusion_s": 0.0030742210037715267,
+      "wall_s": 1.8959836710018863,
+      "seam": {
+        "seam_median_grad": 0.00011468513293631365,
+        "seam_p99_grad": 0.4238424285326262,
+        "seam_max_grad": 0.7875984345067046,
+        "interior_median_grad": 0.00011301516286086125,
+        "interior_p99_grad": 0.428196538846115,
+        "seam_ratio_median": 1.0147765133315065,
+        "seam_ratio_p99": 0.9898315144601311,
+        "seam_second_diff_max": 0.8888188356020261,
+        "n_seam_lines": 34
+      },
+      "jump_residual": {
+        "jump_residual_max": 3.3306690738754696e-16,
+        "jump_residual_p99": 1.1102230246251565e-16,
+        "jump_residual_mean_abs": 1.0831395311516764e-17
+      }
+    },
+    {
+      "name": "new_t256_o64_b1",
+      "tile": 256,
+      "overlap": 64,
+      "micro_batch": 1,
+      "n_tiles": 15,
+      "max_abs_diff_vs_whole": 4.440892098500626e-16,
+      "mean_abs_diff_vs_whole": 7.844350617826149e-18,
+      "ratio_tiled": 0.4190196990966797,
+      "ratio_whole": 0.4190196990966797,
+      "ratio_gt": 0.4199848175048828,
+      "ratio_diff_vs_whole": 0.0,
+      "ratio_diff_vs_gt": 0.000965118408203125,
+      "forward_s": 1.425097952993383,
+      "fusion_s": 0.00215574800313334,
+      "wall_s": 1.4313736310032255,
+      "seam": {
+        "seam_median_grad": 0.00010733543267695076,
+        "seam_p99_grad": 0.47660660930480636,
+        "seam_max_grad": 0.7730366497802663,
+        "interior_median_grad": 0.00011327353072466094,
+        "interior_p99_grad": 0.42369123015303756,
+        "seam_ratio_median": 0.9475773558279778,
+        "seam_ratio_p99": 1.1248913722677971,
+        "seam_second_diff_max": 0.7086101509253516,
+        "n_seam_lines": 11
+      },
+      "jump_residual": {
+        "jump_residual_max": 2.220446049250313e-16,
+        "jump_residual_p99": 1.1102230246251565e-16,
+        "jump_residual_mean_abs": 4.657592167537896e-18
+      }
+    },
+    {
+      "name": "new_t256_o64_b4",
+      "tile": 256,
+      "overlap": 64,
+      "micro_batch": 4,
+      "n_tiles": 15,
+      "max_abs_diff_vs_whole": 4.440892098500626e-16,
+      "mean_abs_diff_vs_whole": 7.844350617826149e-18,
+      "ratio_tiled": 0.4190196990966797,
+      "ratio_whole": 0.4190196990966797,
+      "ratio_gt": 0.4199848175048828,
+      "ratio_diff_vs_whole": 0.0,
+      "ratio_diff_vs_gt": 0.000965118408203125,
+      "forward_s": 1.7559483389995876,
+      "fusion_s": 0.001462550997530343,
+      "wall_s": 1.7617032650014153,
+      "seam": {
+        "seam_median_grad": 0.00010733543267695076,
+        "seam_p99_grad": 0.47660660930480636,
+        "seam_max_grad": 0.7730366497802663,
+        "interior_median_grad": 0.00011327353072466094,
+        "interior_p99_grad": 0.42369123015303756,
+        "seam_ratio_median": 0.9475773558279778,
+        "seam_ratio_p99": 1.1248913722677971,
+        "seam_second_diff_max": 0.7086101509253516,
+        "n_seam_lines": 11
+      },
+      "jump_residual": {
+        "jump_residual_max": 2.220446049250313e-16,
+        "jump_residual_p99": 1.1102230246251565e-16,
+        "jump_residual_mean_abs": 4.657592167537896e-18
+      }
+    },
+    {
+      "name": "new_t192_o64_b4",
+      "tile": 192,
+      "overlap": 64,
+      "micro_batch": 4,
+      "n_tiles": 32,
+      "max_abs_diff_vs_whole": 4.440892098500626e-16,
+      "mean_abs_diff_vs_whole": 1.1851450078688205e-17,
+      "ratio_tiled": 0.4190196990966797,
+      "ratio_whole": 0.4190196990966797,
+      "ratio_gt": 0.4199848175048828,
+      "ratio_diff_vs_whole": 0.0,
+      "ratio_diff_vs_gt": 0.000965118408203125,
+      "forward_s": 2.0241437300101097,
+      "fusion_s": 0.00208908800050267,
+      "wall_s": 2.0330020379988127,
+      "seam": {
+        "seam_median_grad": 0.0001099232502943014,
+        "seam_p99_grad": 0.4879939417016976,
+        "seam_max_grad": 0.7875984345067049,
+        "interior_median_grad": 0.00011327203254772253,
+        "interior_p99_grad": 0.42477034701473804,
+        "seam_ratio_median": 0.9704359306658844,
+        "seam_ratio_p99": 1.1488418274277914,
+        "seam_second_diff_max": 0.7454602530835999,
+        "n_seam_lines": 18
+      },
+      "jump_residual": {
+        "jump_residual_max": 2.220446049250313e-16,
+        "jump_residual_p99": 1.1102230246251565e-16,
+        "jump_residual_mean_abs": 6.618862759922886e-18
+      }
+    }
+  ],
+  "legacy_matrix": [
+    {
+      "name": "legacy_b1_lastwrite_bnstat",
+      "tile": 128,
+      "overlap": 48,
+      "micro_batch": 1,
+      "kind": "legacy",
+      "bn_train_mode": true,
+      "n_tiles": 78,
+      "max_abs_diff_vs_whole": 0.9915958351832007,
+      "mean_abs_diff_vs_whole": 0.09450736344383688,
+      "ratio_legacy": 0.41150856018066406,
+      "ratio_whole": 0.4190196990966797,
+      "ratio_gt": 0.4199848175048828,
+      "ratio_diff_vs_gt": 0.00847625732421875,
+      "ratio_underestimate_vs_gt": 0.00847625732421875,
+      "forward_s": 1.2611251270063804,
+      "stitch_s": 0.002967895004985621,
+      "wall_s": 1.2660321180010214,
+      "seam": {
+        "seam_median_grad": 0.005598689723453676,
+        "seam_p99_grad": 0.9402714073547023,
+        "seam_max_grad": 0.9924000062921108,
+        "interior_median_grad": 0.0005814147136229721,
+        "interior_p99_grad": 0.43781892648026405,
+        "seam_ratio_median": 9.62942557806477,
+        "seam_ratio_p99": 2.147626222814605,
+        "seam_second_diff_max": 1.1339630789829984,
+        "n_seam_lines": 34
+      },
+      "jump_residual": {
+        "jump_residual_max": 0.9922919981961548,
+        "jump_residual_p99": 0.9402782482225049,
+        "jump_residual_mean_abs": 0.06313368661569219
+      },
+      "boundaries_h": [
+        80,
+        128,
+        160,
+        208,
+        240,
+        288,
+        320,
+        368,
+        384,
+        448
+      ],
+      "boundaries_w": [
+        80,
+        128,
+        160,
+        208,
+        240,
+        288,
+        320,
+        368,
+        400,
+        448,
+        480,
+        528,
+        560,
+        608,
+        640,
+        688,
+        720,
+        768,
+        800,
+        848,
+        880,
+        896,
+        928,
+        1008
+      ]
+    },
+    {
+      "name": "legacy_b4_lastwrite_bnstat",
+      "tile": 128,
+      "overlap": 48,
+      "micro_batch": 4,
+      "kind": "legacy",
+      "bn_train_mode": true,
+      "n_tiles": 78,
+      "max_abs_diff_vs_whole": 0.9892974307508668,
+      "mean_abs_diff_vs_whole": 0.03381833550677149,
+      "ratio_legacy": 0.4072132110595703,
+      "ratio_whole": 0.4190196990966797,
+      "ratio_gt": 0.4199848175048828,
+      "ratio_diff_vs_gt": 0.0127716064453125,
+      "ratio_underestimate_vs_gt": 0.0127716064453125,
+      "forward_s": 2.2039575459966727,
+      "stitch_s": 0.001447095986804925,
+      "wall_s": 2.20723100000032,
+      "seam": {
+        "seam_median_grad": 0.0027517743669373774,
+        "seam_p99_grad": 0.5351998632134848,
+        "seam_max_grad": 0.9813209205040933,
+        "interior_median_grad": 0.00029384280956812597,
+        "interior_p99_grad": 0.41592845140047313,
+        "seam_ratio_median": 9.364783717583563,
+        "seam_ratio_p99": 1.286759444830297,
+        "seam_second_diff_max": 1.1505976163259928,
+        "n_seam_lines": 34
+      },
+      "jump_residual": {
+        "jump_residual_max": 0.938266028534266,
+        "jump_residual_p99": 0.45683680714487374,
+        "jump_residual_mean_abs": 0.03780457241234218
+      },
+      "boundaries_h": [
+        80,
+        128,
+        160,
+        208,
+        240,
+        288,
+        320,
+        368,
+        384,
+        448
+      ],
+      "boundaries_w": [
+        80,
+        128,
+        160,
+        208,
+        240,
+        288,
+        320,
+        368,
+        400,
+        448,
+        480,
+        528,
+        560,
+        608,
+        640,
+        688,
+        720,
+        768,
+        800,
+        848,
+        880,
+        896,
+        928,
+        1008
+      ]
+    },
+    {
+      "name": "unnorm_weight_b4",
+      "tile": 128,
+      "overlap": 48,
+      "micro_batch": 4,
+      "kind": "unnorm",
+      "bn_train_mode": false,
+      "n_tiles": 78,
+      "max_abs_diff_vs_whole": 4.939601901157791,
+      "mean_abs_diff_vs_whole": 0.33018986238444586,
+      "ratio_legacy": 0.42242431640625,
+      "ratio_whole": 0.4190196990966797,
+      "ratio_gt": 0.4199848175048828,
+      "ratio_diff_vs_gt": 0.0024394989013671875,
+      "ratio_underestimate_vs_gt": -0.0024394989013671875,
+      "forward_s": 2.0178148109953327,
+      "stitch_s": 0.008464504993753508,
+      "wall_s": 2.028210502998263,
+      "seam": {
+        "seam_median_grad": 0.00015000641763848917,
+        "seam_p99_grad": 0.5380231629401416,
+        "seam_max_grad": 2.9460963307041217,
+        "interior_median_grad": 0.0003475391352846767,
+        "interior_p99_grad": 0.6547603530926338,
+        "seam_ratio_median": 0.43162453656907207,
+        "seam_ratio_p99": 0.821710050706448,
+        "seam_second_diff_max": 2.6844761593105555,
+        "n_seam_lines": 34
+      },
+      "jump_residual": {
+        "jump_residual_max": 2.2033176253383937,
+        "jump_residual_p99": 0.06747310091363766,
+        "jump_residual_mean_abs": 0.003655710873864809
+      },
+      "boundaries_h": [
+        80,
+        128,
+        160,
+        208,
+        240,
+        288,
+        320,
+        368,
+        384,
+        448
+      ],
+      "boundaries_w": [
+        80,
+        128,
+        160,
+        208,
+        240,
+        288,
+        320,
+        368,
+        400,
+        448,
+        480,
+        528,
+        560,
+        608,
+        640,
+        688,
+        720,
+        768,
+        800,
+        848,
+        880,
+        896,
+        928,
+        1008
+      ]
+    }
+  ],
+  "artifacts": [
+    "seam_comparison.png",
+    "seam_profile.csv",
+    "stress_section.npz",
+    "whole_reference_prob.npy"
+  ],
+  "station": {
+    "threshold": 0.3,
+    "checks": [
+      {
+        "name": "low_ratio_archived",
+        "passed": true,
+        "detail": "decision=archived opinion=矿脉占比未达送检线，岩心归档留存，暂不安排取样。"
+      },
+      {
+        "name": "old_view_shows_archived",
+        "passed": true,
+        "detail": "latest=archived"
+      },
+      {
+        "name": "ratio_cross_line_approves",
+        "passed": true,
+        "detail": "c2=approved live_view=approved"
+      },
+      {
+        "name": "approval_reserves_furnace_slot",
+        "passed": true,
+        "detail": "ZK-01 used=1"
+      },
+      {
+        "name": "stale_view_snapshot_frozen",
+        "passed": true,
+        "detail": "old_view ratio=0.12"
+      },
+      {
+        "name": "old_certificate_keeps_historical_ratio",
+        "passed": true,
+        "detail": "c1 ratio=0.12 decision=archived"
+      },
+      {
+        "name": "old_certificate_readonly_assignment_raises",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "old_certificate_opinion_readonly",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "seal_locked_holds_borehole",
+        "passed": true,
+        "detail": "c3=held_seal"
+      },
+      {
+        "name": "hold_does_not_consume_slot",
+        "passed": true,
+        "detail": "used=1"
+      },
+      {
+        "name": "furnace_full_holds_borehole",
+        "passed": true,
+        "detail": "c4=held_furnace free=0"
+      },
+      {
+        "name": "neighbor_borehole_routed_approved",
+        "passed": true,
+        "detail": "target=ZK-02 routed=True decision=approved"
+      },
+      {
+        "name": "neighbor_slot_reserved",
+        "passed": true,
+        "detail": "ZK-02 used=1"
+      },
+      {
+        "name": "certificate_hash_chain_verifies",
+        "passed": true,
+        "detail": "certificates=5"
+      },
+      {
+        "name": "history_append_only",
+        "passed": true,
+        "detail": "sequence 1..5，首证 0.12 定格"
+      },
+      {
+        "name": "pipeline_ratio_linked_to_station",
+        "passed": true,
+        "detail": "stress_ratio=0.4190 -> approved"
+      },
+      {
+        "name": "linked_ratio_respects_seal",
+        "passed": true,
+        "detail": "ZK-LOCKED -> held_seal"
+      }
+    ],
+    "ledger_verified": true,
+    "certificates": [
+      {
+        "cert_id": "CERT-CORE-057-0001",
+        "core_id": "CORE-057",
+        "borehole_id": "ZK-01",
+        "vein_ratio": 0.12,
+        "model_code": "corevein-veinfcn-v1",
+        "threshold": 0.3,
+        "decision": "archived",
+        "opinion": "矿脉占比未达送检线，岩心归档留存，暂不安排取样。",
+        "sequence": 1,
+        "issued_at": "2026-12-10T20:14:30.029643+00:00",
+        "routed_from": null,
+        "prev_hash": "",
+        "hash": "22dc0649b14898ebf29cd5384f7303854fccca850b874bbfc5048ebf1b301af1",
+        "decision_label": "归档"
+      },
+      {
+        "cert_id": "CERT-CORE-057-0002",
+        "core_id": "CORE-057",
+        "borehole_id": "ZK-01",
+        "vein_ratio": 0.42,
+        "model_code": "corevein-veinfcn-v1",
+        "threshold": 0.3,
+        "decision": "approved",
+        "opinion": "矿脉占比已升过送检线，钻孔保管封条未锁且化验炉有空槽，准予取样。",
+        "sequence": 2,
+        "issued_at": "2026-12-10T20:14:30.029729+00:00",
+        "routed_from": null,
+        "prev_hash": "22dc0649b14898ebf29cd5384f7303854fccca850b874bbfc5048ebf1b301af1",
+        "hash": "7666660f1a5824766ad7768078ab6b250dd794819bacb77dbe59f1e6fb22eb0b",
+        "decision_label": "准予取样"
+      },
+      {
+        "cert_id": "CERT-CORE-057-0003",
+        "core_id": "CORE-057",
+        "borehole_id": "ZK-01",
+        "vein_ratio": 0.42,
+        "model_code": "corevein-veinfcn-v1",
+        "threshold": 0.3,
+        "decision": "held_seal",
+        "opinion": "矿脉占比已达标，但该钻孔保管封条加锁，立即暂扣该孔取样，待解封后复核。",
+        "sequence": 3,
+        "issued_at": "2026-12-10T20:14:30.029767+00:00",
+        "routed_from": null,
+        "prev_hash": "7666660f1a5824766ad7768078ab6b250dd794819bacb77dbe59f1e6fb22eb0b",
+        "hash": "badb3f28f320bad84901631ada6455caaf09abd08b86e50911d7a705640e137c",
+        "decision_label": "暂扣-封条锁"
+      },
+      {
+        "cert_id": "CERT-CORE-057-0004",
+        "core_id": "CORE-057",
+        "borehole_id": "ZK-01",
+        "vein_ratio": 0.42,
+        "model_code": "corevein-veinfcn-v1",
+        "threshold": 0.3,
+        "decision": "held_furnace",
+        "opinion": "矿脉占比已达标，但化验炉空余槽位为零（排满），立即暂扣该孔取样，待炉位释放后复核。",
+        "sequence": 4,
+        "issued_at": "2026-12-10T20:14:30.029788+00:00",
+        "routed_from": null,
+        "prev_hash": "badb3f28f320bad84901631ada6455caaf09abd08b86e50911d7a705640e137c",
+        "hash": "4a91554fa61eb3d7474f3dc82e4e00b3600ec0230dbc517d3474144003c80799",
+        "decision_label": "暂扣-炉位排满"
+      },
+      {
+        "cert_id": "CERT-CORE-057-0005",
+        "core_id": "CORE-057",
+        "borehole_id": "ZK-02",
+        "vein_ratio": 0.42,
+        "model_code": "corevein-veinfcn-v1",
+        "threshold": 0.3,
+        "decision": "approved",
+        "opinion": "矿脉占比已升过送检线，钻孔保管封条未锁且化验炉有空槽，准予取样。",
+        "sequence": 5,
+        "issued_at": "2026-12-10T20:14:30.029809+00:00",
+        "routed_from": "ZK-01",
+        "prev_hash": "4a91554fa61eb3d7474f3dc82e4e00b3600ec0230dbc517d3474144003c80799",
+        "hash": "53e64e5b2d9c8f3d8d579cc7a13d4f47cdd809a42d785cef447fa62707af3ce6",
+        "decision_label": "准予取样"
+      },
+      {
+        "cert_id": "CERT-CORE-STRESS-057-0006",
+        "core_id": "CORE-STRESS-057",
+        "borehole_id": "ZK-LINK",
+        "vein_ratio": 0.4190196990966797,
+        "model_code": "corevein-veinfcn-v1",
+        "threshold": 0.3,
+        "decision": "approved",
+        "opinion": "矿脉占比已升过送检线，钻孔保管封条未锁且化验炉有空槽，准予取样。",
+        "sequence": 6,
+        "issued_at": "2026-12-10T20:14:30.029855+00:00",
+        "routed_from": null,
+        "prev_hash": "53e64e5b2d9c8f3d8d579cc7a13d4f47cdd809a42d785cef447fa62707af3ce6",
+        "hash": "8d4e3108283c277778426350cc1007baf7aa7b395acd14f725a3a920f6424cfc",
+        "decision_label": "准予取样"
+      },
+      {
+        "cert_id": "CERT-CORE-STRESS-057-0007",
+        "core_id": "CORE-STRESS-057",
+        "borehole_id": "ZK-LOCKED",
+        "vein_ratio": 0.4190196990966797,
+        "model_code": "corevein-veinfcn-v1",
+        "threshold": 0.3,
+        "decision": "held_seal",
+        "opinion": "矿脉占比已达标，但该钻孔保管封条加锁，立即暂扣该孔取样，待解封后复核。",
+        "sequence": 7,
+        "issued_at": "2026-12-10T20:14:30.029870+00:00",
+        "routed_from": null,
+        "prev_hash": "8d4e3108283c277778426350cc1007baf7aa7b395acd14f725a3a920f6424cfc",
+        "hash": "a40349c6d549ea5146d8275edce6da0c2a7e96b0cfd2d277300491e85c16b4cf",
+        "decision_label": "暂扣-封条锁"
+      }
+    ],
+    "audit_trail": [
+      {
+        "seq": 1,
+        "at": "2026-12-10T20:14:30.029616+00:00",
+        "action": "register_borehole",
+        "detail": {
+          "borehole": "ZK-01",
+          "seal_locked": false,
+          "furnace_capacity": 2
+        }
+      },
+      {
+        "seq": 2,
+        "at": "2026-12-10T20:14:30.029632+00:00",
+        "action": "register_borehole",
+        "detail": {
+          "borehole": "ZK-02",
+          "seal_locked": false,
+          "furnace_capacity": 2
+        }
+      },
+      {
+        "seq": 3,
+        "at": "2026-12-10T20:14:30.029708+00:00",
+        "action": "submit_analysis",
+        "detail": {
+          "core_id": "CORE-057",
+          "borehole": "ZK-01",
+          "vein_ratio": 0.12,
+          "model_code": "corevein-veinfcn-v1",
+          "decision": "archived",
+          "cert_id": "CERT-CORE-057-0001",
+          "slot_reserved": false,
+          "routed_from": null
+        }
+      },
+      {
+        "seq": 4,
+        "at": "2026-12-10T20:14:30.029743+00:00",
+        "action": "submit_analysis",
+        "detail": {
+          "core_id": "CORE-057",
+          "borehole": "ZK-01",
+          "vein_ratio": 0.42,
+          "model_code": "corevein-veinfcn-v1",
+          "decision": "approved",
+          "cert_id": "CERT-CORE-057-0002",
+          "slot_reserved": true,
+          "routed_from": null
+        }
+      },
+      {
+        "seq": 5,
+        "at": "2026-12-10T20:14:30.029763+00:00",
+        "action": "set_seal_lock",
+        "detail": {
+          "borehole": "ZK-01",
+          "seal_locked": true
+        }
+      },
+      {
+        "seq": 6,
+        "at": "2026-12-10T20:14:30.029777+00:00",
+        "action": "submit_analysis",
+        "detail": {
+          "core_id": "CORE-057",
+          "borehole": "ZK-01",
+          "vein_ratio": 0.42,
+          "model_code": "corevein-veinfcn-v1",
+          "decision": "held_seal",
+          "cert_id": "CERT-CORE-057-0003",
+          "slot_reserved": false,
+          "routed_from": null
+        }
+      },
+      {
+        "seq": 7,
+        "at": "2026-12-10T20:14:30.029782+00:00",
+        "action": "set_seal_lock",
+        "detail": {
+          "borehole": "ZK-01",
+          "seal_locked": false
+        }
+      },
+      {
+        "seq": 8,
+        "at": "2026-12-10T20:14:30.029785+00:00",
+        "action": "fill_furnace",
+        "detail": {
+          "borehole": "ZK-01",
+          "furnace_used": 2
+        }
+      },
+      {
+        "seq": 9,
+        "at": "2026-12-10T20:14:30.029797+00:00",
+        "action": "submit_analysis",
+        "detail": {
+          "core_id": "CORE-057",
+          "borehole": "ZK-01",
+          "vein_ratio": 0.42,
+          "model_code": "corevein-veinfcn-v1",
+          "decision": "held_furnace",
+          "cert_id": "CERT-CORE-057-0004",
+          "slot_reserved": false,
+          "routed_from": null
+        }
+      },
+      {
+        "seq": 10,
+        "at": "2026-12-10T20:14:30.029817+00:00",
+        "action": "submit_analysis",
+        "detail": {
+          "core_id": "CORE-057",
+          "borehole": "ZK-02",
+          "vein_ratio": 0.42,
+          "model_code": "corevein-veinfcn-v1",
+          "decision": "approved",
+          "cert_id": "CERT-CORE-057-0005",
+          "slot_reserved": true,
+          "routed_from": "ZK-01"
+        }
+      },
+      {
+        "seq": 11,
+        "at": "2026-12-10T20:14:30.029819+00:00",
+        "action": "route_to_neighbor",
+        "detail": {
+          "core_id": "CORE-057",
+          "from": "ZK-01",
+          "to": "ZK-02",
+          "reason": "held_furnace",
+          "cert_id": "CERT-CORE-057-0005"
+        }
+      },
+      {
+        "seq": 12,
+        "at": "2026-12-10T20:14:30.029852+00:00",
+        "action": "register_borehole",
+        "detail": {
+          "borehole": "ZK-LINK",
+          "seal_locked": false,
+          "furnace_capacity": 4
+        }
+      },
+      {
+        "seq": 13,
+        "at": "2026-12-10T20:14:30.029864+00:00",
+        "action": "submit_analysis",
+        "detail": {
+          "core_id": "CORE-STRESS-057",
+          "borehole": "ZK-LINK",
+          "vein_ratio": 0.4190196990966797,
+          "model_code": "corevein-veinfcn-v1",
+          "decision": "approved",
+          "cert_id": "CERT-CORE-STRESS-057-0006",
+          "slot_reserved": true,
+          "routed_from": null
+        }
+      },
+      {
+        "seq": 14,
+        "at": "2026-12-10T20:14:30.029868+00:00",
+        "action": "register_borehole",
+        "detail": {
+          "borehole": "ZK-LOCKED",
+          "seal_locked": true,
+          "furnace_capacity": 4
+        }
+      },
+      {
+        "seq": 15,
+        "at": "2026-12-10T20:14:30.029878+00:00",
+        "action": "submit_analysis",
+        "detail": {
+          "core_id": "CORE-STRESS-057",
+          "borehole": "ZK-LOCKED",
+          "vein_ratio": 0.4190196990966797,
+          "model_code": "corevein-veinfcn-v1",
+          "decision": "held_seal",
+          "cert_id": "CERT-CORE-STRESS-057-0007",
+          "slot_reserved": false,
+          "routed_from": null
+        }
+      }
+    ],
+    "linked_submission": {
+      "cert_id": "CERT-CORE-STRESS-057-0006",
+      "core_id": "CORE-STRESS-057",
+      "borehole_id": "ZK-LINK",
+      "vein_ratio": 0.4190196990966797,
+      "model_code": "corevein-veinfcn-v1",
+      "threshold": 0.3,
+      "decision": "approved",
+      "opinion": "矿脉占比已升过送检线，钻孔保管封条未锁且化验炉有空槽，准予取样。",
+      "sequence": 6,
+      "issued_at": "2026-12-10T20:14:30.029855+00:00",
+      "routed_from": null,
+      "prev_hash": "53e64e5b2d9c8f3d8d579cc7a13d4f47cdd809a42d785cef447fa62707af3ce6",
+      "hash": "8d4e3108283c277778426350cc1007baf7aa7b395acd14f725a3a920f6424cfc",
+      "decision_label": "准予取样"
+    },
+    "all_passed": true
+  },
+  "stress": {
+    "scenario": "512x1024 float64 streaming overlap-edge sliding window",
+    "hardware": {
+      "cpu_threads": 1,
+      "numpy": "2.2.6",
+      "torch": "2.7.1+cpu"
+    },
+    "image": {
+      "height": 512,
+      "width": 1024,
+      "dtype": "float64",
+      "seed": 20261210,
+      "gt_vein_ratio": 0.4199848175048828,
+      "hdr_min": 0.10849325208867339,
+      "hdr_max": 18.05623061453387
+    },
+    "config": {
+      "tile_h": 64,
+      "tile_w": 64,
+      "overlap_h": 24,
+      "overlap_w": 24,
+      "micro_batch": 1,
+      "context_radius": 4,
+      "feather": 8,
+      "n_tiles": 325,
+      "starts_y": [
+        0,
+        40,
+        80,
+        120,
+        160,
+        200,
+        240,
+        280,
+        320,
+        360,
+        400,
+        440,
+        448
+      ],
+      "starts_x": [
+        0,
+        40,
+        80,
+        120,
+        160,
+        200,
+        240,
+        280,
+        320,
+        360,
+        400,
+        440,
+        480,
+        520,
+        560,
+        600,
+        640,
+        680,
+        720,
+        760,
+        800,
+        840,
+        880,
+        920,
+        960
+      ]
+    },
+    "timing": {
+      "generation_ms": 398.0533190006099,
+      "warmup_wall_ms": 1099.2255870005465,
+      "runs": [
+        {
+          "run": 1,
+          "wall_ms": 1115.4426760003844,
+          "forward_ms": 1101.986472021963,
+          "fusion_ms": 10.457467007654486,
+          "tiles": 325,
+          "micro_batch": 1,
+          "vein_ratio": 0.4190196990966797
+        },
+        {
+          "run": 2,
+          "wall_ms": 1098.9124000006996,
+          "forward_ms": 1085.6748490077734,
+          "fusion_ms": 9.514168035821058,
+          "tiles": 325,
+          "micro_batch": 1,
+          "vein_ratio": 0.4190196990966797
+        },
+        {
+          "run": 3,
+          "wall_ms": 1091.5509090009436,
+          "forward_ms": 1079.963984011556,
+          "fusion_ms": 8.703945015440695,
+          "tiles": 325,
+          "micro_batch": 1,
+          "vein_ratio": 0.4190196990966797
+        }
+      ],
+      "median_wall_ms": 1098.9124000006996,
+      "median_forward_ms": 1085.6748490077734,
+      "median_fusion_ms": 9.514168035821058,
+      "gate_time_budget_s": 4.5,
+      "time_passed": true
+    },
+    "memory": {
+      "rss_peak_vmhwm_mb": 291.8,
+      "rss_peak_sampler_mb": 291.9,
+      "rss_peak_ru_maxrss_mb": 1327.8,
+      "ru_maxrss_note": "fork+exec 编排时可能包含父进程 exec 前的 ru_maxrss 高水位",
+      "phase_rss_ru_maxrss_mb": [
+        {
+          "phase": "entry",
+          "ru_maxrss_mb": 1327.8
+        },
+        {
+          "phase": "section_generated",
+          "ru_maxrss_mb": 1327.8
+        },
+        {
+          "phase": "model_loaded",
+          "ru_maxrss_mb": 1327.8
+        },
+        {
+          "phase": "plan_built",
+          "ru_maxrss_mb": 1327.8
+        },
+        {
+          "phase": "after_warmup",
+          "ru_maxrss_mb": 1327.8
+        },
+        {
+          "phase": "after_timed_runs",
+          "ru_maxrss_mb": 1327.8
+        }
+      ],
+      "gate_memory_budget_mb": 520.0,
+      "memory_passed": true,
+      "estimated_managed_live_mb": 28.9,
+      "tile_im2col_bytes": 7077888
+    },
+    "prediction": {
+      "pred_vein_ratio_last_run": 0.4190196990966797,
+      "gt_vein_ratio": 0.4199848175048828
+    },
+    "weights_source": "trained_assets",
+    "passed": true
+  },
+  "naive_expansion": {
+    "scenario": "naive whole-image im2col expansion (the >1.7 GiB blunt approach)",
+    "image": {
+      "height": 512,
+      "width": 1024
+    },
+    "channels": 56,
+    "unfold_columns_gib": 1.969,
+    "unfold_columns_bytes": 2113929216,
+    "rss_peak_vmhwm_mb": 4530.6,
+    "rss_peak_ru_maxrss_mb": 4530.6,
+    "rss_peak_sampler_mb": 4530.9,
+    "exceeds_1_7gib": true,
+    "elapsed_s": 1.223,
+    "note": "整图尺度显式展开 + 全幅卷积；流式方案把展开限制在单块 T x T 上。"
+  },
+  "tradeoff": {
+    "scenario": "tile/overlap/micro-batch tradeoff sweep @512x1024 fp64",
+    "gt_vein_ratio": 0.4199848175048828,
+    "rows": [
+      {
+        "tile": 64,
+        "overlap": 24,
+        "micro_batch": 1,
+        "n_tiles": 325,
+        "wall_ms": 1121.8,
+        "forward_ms": 1108.5,
+        "fusion_ms": 10.28,
+        "sampler_peak_rss_mb": 281.0,
+        "vein_ratio": 0.41902
+      },
+      {
+        "tile": 96,
+        "overlap": 32,
+        "micro_batch": 1,
+        "n_tiles": 128,
+        "wall_ms": 981.7,
+        "forward_ms": 972.6,
+        "fusion_ms": 6.4,
+        "sampler_peak_rss_mb": 297.5,
+        "vein_ratio": 0.41902
+      },
+      {
+        "tile": 128,
+        "overlap": 48,
+        "micro_batch": 1,
+        "n_tiles": 78,
+        "wall_ms": 1121.3,
+        "forward_ms": 1112.5,
+        "fusion_ms": 6.02,
+        "sampler_peak_rss_mb": 322.3,
+        "vein_ratio": 0.41902
+      },
+      {
+        "tile": 128,
+        "overlap": 48,
+        "micro_batch": 4,
+        "n_tiles": 78,
+        "wall_ms": 1974.8,
+        "forward_ms": 1969.0,
+        "fusion_ms": 3.19,
+        "sampler_peak_rss_mb": 438.3,
+        "vein_ratio": 0.41902
+      },
+      {
+        "tile": 192,
+        "overlap": 64,
+        "micro_batch": 1,
+        "n_tiles": 32,
+        "wall_ms": 1807.8,
+        "forward_ms": 1801.2,
+        "fusion_ms": 3.94,
+        "sampler_peak_rss_mb": 391.0,
+        "vein_ratio": 0.41902
+      },
+      {
+        "tile": 256,
+        "overlap": 64,
+        "micro_batch": 1,
+        "n_tiles": 15,
+        "wall_ms": 1548.9,
+        "forward_ms": 1544.0,
+        "fusion_ms": 2.25,
+        "sampler_peak_rss_mb": 439.0,
+        "vein_ratio": 0.41902
+      },
+      {
+        "tile": 256,
+        "overlap": 96,
+        "micro_batch": 4,
+        "n_tiles": 18,
+        "wall_ms": 2059.7,
+        "forward_ms": 2054.3,
+        "fusion_ms": 1.73,
+        "sampler_peak_rss_mb": 838.3,
+        "vein_ratio": 0.41902
+      }
+    ]
+  },
+  "gates": {
+    "g1_single_microbatch_vs_whole": {
+      "passed": true,
+      "max_pixel_diff": 5.551115123125783e-16,
+      "ratio_diff": 0.0,
+      "thresholds": {
+        "max_pixel_diff": 1e-05,
+        "ratio_diff": 0.0001
+      }
+    },
+    "g2_multi_microbatch_vs_whole": {
+      "passed": true,
+      "worst_max_pixel_diff_all_configs": 5.551115123125783e-16,
+      "worst_ratio_diff_all_configs": 0.0,
+      "thresholds": {
+        "max_pixel_diff": 1e-05,
+        "ratio_diff": 0.0001
+      }
+    },
+    "g3_seam_smoothness": {
+      "passed": true,
+      "new_worst_seam_ratio_p99": 1.1488418274277914,
+      "new_prod_seam_p99_grad": 0.4238424285326262,
+      "new_jump_residual_max": 3.3306690738754696e-16,
+      "legacy_b4_seam_ratio_p99": 1.286759444830297,
+      "legacy_b4_seam_p99_grad": 0.5351998632134848,
+      "legacy_b4_jump_residual_max": 0.938266028534266,
+      "unnorm_seam_ratio_p99": 0.821710050706448,
+      "threshold_seam_ratio_p99": 2.5
+    },
+    "g4_vein_ratio_accuracy": {
+      "passed": true,
+      "pred_ratio": 0.4190196990966797,
+      "gt_ratio": 0.4199848175048828,
+      "whole_ratio": 0.4190196990966797,
+      "diff_vs_gt": 0.000965118408203125,
+      "threshold_gt_tolerance": 0.06
+    },
+    "g5_legacy_fault_empirically_demonstrated": {
+      "passed": true,
+      "legacy_b1_maxdiff": 0.9915958351832007,
+      "legacy_b4_maxdiff": 0.9892974307508668,
+      "legacy_b1_ratio": 0.41150856018066406,
+      "legacy_b4_ratio": 0.4072132110595703,
+      "gt_ratio": 0.4199848175048828,
+      "legacy_b4_underestimate_vs_gt": 0.0127716064453125,
+      "legacy_b1_jump_residual_max": 0.9922919981961548,
+      "legacy_b4_jump_residual_max": 0.938266028534266,
+      "legacy_b1_vs_b4_map_maxdiff": 0.9922160347970905,
+      "new_b1_vs_b4_map_maxdiff": 0.0
+    },
+    "g6_station_logic_and_readonly_certs": {
+      "passed": true,
+      "checks_total": 17,
+      "checks_passed": 17,
+      "ledger_verified": true
+    },
+    "g7_stress_memory_520mb": {
+      "passed": true,
+      "vmhwm_peak_mb": 291.8,
+      "sampler_peak_mb": 291.9,
+      "ru_maxrss_mb_inherited_note": 1327.8,
+      "budget_mb": 520.0
+    },
+    "g8_stress_time_4_5s_with_phase_split": {
+      "passed": true,
+      "median_wall_ms": 1098.9124000006996,
+      "median_forward_ms": 1085.6748490077734,
+      "median_fusion_ms": 9.514168035821058,
+      "budget_s": 4.5
+    },
+    "g9_naive_whole_expansion_contrast": {
+      "passed": true,
+      "naive_rss_mb": 4530.6,
+      "naive_unfold_gib": 1.969
+    }
+  },
+  "passed": true,
+  "elapsed_s": 44.6
+}

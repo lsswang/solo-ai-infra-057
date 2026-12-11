@@ -1,0 +1,149 @@
+{
+  "scenario": "512x1024 float64 streaming overlap-edge sliding window",
+  "hardware": {
+    "cpu_threads": 1,
+    "numpy": "2.2.6",
+    "torch": "2.7.1+cpu"
+  },
+  "image": {
+    "height": 512,
+    "width": 1024,
+    "dtype": "float64",
+    "seed": 20261210,
+    "gt_vein_ratio": 0.4199848175048828,
+    "hdr_min": 0.10849325208867339,
+    "hdr_max": 18.05623061453387
+  },
+  "config": {
+    "tile_h": 64,
+    "tile_w": 64,
+    "overlap_h": 24,
+    "overlap_w": 24,
+    "micro_batch": 1,
+    "context_radius": 4,
+    "feather": 8,
+    "n_tiles": 325,
+    "starts_y": [
+      0,
+      40,
+      80,
+      120,
+      160,
+      200,
+      240,
+      280,
+      320,
+      360,
+      400,
+      440,
+      448
+    ],
+    "starts_x": [
+      0,
+      40,
+      80,
+      120,
+      160,
+      200,
+      240,
+      280,
+      320,
+      360,
+      400,
+      440,
+      480,
+      520,
+      560,
+      600,
+      640,
+      680,
+      720,
+      760,
+      800,
+      840,
+      880,
+      920,
+      960
+    ]
+  },
+  "timing": {
+    "generation_ms": 398.0533190006099,
+    "warmup_wall_ms": 1099.2255870005465,
+    "runs": [
+      {
+        "run": 1,
+        "wall_ms": 1115.4426760003844,
+        "forward_ms": 1101.986472021963,
+        "fusion_ms": 10.457467007654486,
+        "tiles": 325,
+        "micro_batch": 1,
+        "vein_ratio": 0.4190196990966797
+      },
+      {
+        "run": 2,
+        "wall_ms": 1098.9124000006996,
+        "forward_ms": 1085.6748490077734,
+        "fusion_ms": 9.514168035821058,
+        "tiles": 325,
+        "micro_batch": 1,
+        "vein_ratio": 0.4190196990966797
+      },
+      {
+        "run": 3,
+        "wall_ms": 1091.5509090009436,
+        "forward_ms": 1079.963984011556,
+        "fusion_ms": 8.703945015440695,
+        "tiles": 325,
+        "micro_batch": 1,
+        "vein_ratio": 0.4190196990966797
+      }
+    ],
+    "median_wall_ms": 1098.9124000006996,
+    "median_forward_ms": 1085.6748490077734,
+    "median_fusion_ms": 9.514168035821058,
+    "gate_time_budget_s": 4.5,
+    "time_passed": true
+  },
+  "memory": {
+    "rss_peak_vmhwm_mb": 291.8,
+    "rss_peak_sampler_mb": 291.9,
+    "rss_peak_ru_maxrss_mb": 1327.8,
+    "ru_maxrss_note": "fork+exec 编排时可能包含父进程 exec 前的 ru_maxrss 高水位",
+    "phase_rss_ru_maxrss_mb": [
+      {
+        "phase": "entry",
+        "ru_maxrss_mb": 1327.8
+      },
+      {
+        "phase": "section_generated",
+        "ru_maxrss_mb": 1327.8
+      },
+      {
+        "phase": "model_loaded",
+        "ru_maxrss_mb": 1327.8
+      },
+      {
+        "phase": "plan_built",
+        "ru_maxrss_mb": 1327.8
+      },
+      {
+        "phase": "after_warmup",
+        "ru_maxrss_mb": 1327.8
+      },
+      {
+        "phase": "after_timed_runs",
+        "ru_maxrss_mb": 1327.8
+      }
+    ],
+    "gate_memory_budget_mb": 520.0,
+    "memory_passed": true,
+    "estimated_managed_live_mb": 28.9,
+    "tile_im2col_bytes": 7077888
+  },
+  "prediction": {
+    "pred_vein_ratio_last_run": 0.4190196990966797,
+    "gt_vein_ratio": 0.4199848175048828
+  },
+  "weights_source": "trained_assets",
+  "passed": true
+}

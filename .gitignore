@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.tmp
+.DS_Store
+
+# 验收产物与随包权重保留在仓库中（证据/资产），不忽略 artifacts/ 与 corevein/assets/
